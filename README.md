@@ -29,7 +29,7 @@ Blizzard's servers.
 | [BagshuiEmptyBagForever](https://github.com/daev-code/BagshuiEmptyBagForever) | Empties a bag into your other bags, or compacts them | Forever ports of [Bagshui](https://github.com/absir/Bagshui) |
 | [pfUIBarOpacityForever](https://github.com/daev-code/pfUIBarOpacityForever) | Fades the action bars out of combat, per bar | - |
 
-### Forks of other people's addons
+### Forks of other people's addons for the WoW Forever client
 
 Changed or ported versions, mostly quick fixes for my own use. I don't necessarily intend to
 maintain them, so please prefer the original where it works for you. Each readme says who made the
