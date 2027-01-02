@@ -22,21 +22,17 @@ original is never modified and keeps updating as usual.
 Tested with 1.12-style classes and content; other versions of the game may differ. Not tested on
 Blizzard's servers.
 
-| Addon | What it does | Extends |
-|---|---|---|
-| [PaladinButton](https://github.com/daev-code/PaladinButton) | One attack key for paladin tanks, where Judgement uses up the seal | - |
-| [PallyPowerNextForever](https://github.com/daev-code/PallyPowerNextForever) | A button that casts whichever blessing is missing next | [Aegis_RallyPower-Forever](https://github.com/daev-code/Aegis_RallyPower-Forever) |
-| [BagshuiEmptyBagForever](https://github.com/daev-code/BagshuiEmptyBagForever) | Empties a bag into your other bags, or compacts them | [Bagshui (Forever port)](https://octowow.st/git/nubolfogef/Bagshui) |
-| [pfUIBarOpacityForever](https://github.com/daev-code/pfUIBarOpacityForever) | Fades the action bars out of combat, per bar | - |
-
-### Modified forks of other people's addons for the WoW Forever client
-
-Changed or ported versions, mostly quick fixes for my own use. I don't necessarily intend to
-maintain them, so please prefer the original where it works for you. Each readme says who made the
-addon, which commit it started from and what's different.
+Some are my own, the rest are modified forks of other people's addons, mostly quick fixes for my
+own use. I don't necessarily intend to maintain the forks, so please prefer the original where it
+works for you. Each fork's readme says who made the addon, which commit it started from and what's
+different.
 
 | Addon | What it does | My main changes | Based on |
 |---|---|---|---|
+| [PaladinButton](https://github.com/daev-code/PaladinButton) | One attack key for paladin tanks, where Judgement uses up the seal | *My own addon* | - |
+| [pfUIBarOpacityForever](https://github.com/daev-code/pfUIBarOpacityForever) | Fades the action bars out of combat, per bar | *My own addon* | - |
+| [PallyPowerNextForever](https://github.com/daev-code/PallyPowerNextForever) | A button that casts whichever blessing is missing next | *My own addon* | Add-on to [daev-code/Aegis_RallyPower-Forever](https://github.com/daev-code/Aegis_RallyPower-Forever) |
+| [BagshuiEmptyBagForever](https://github.com/daev-code/BagshuiEmptyBagForever) | Empties a bag into your other bags, or compacts them | *My own addon* | Add-on to [nubolfogef/Bagshui](https://octowow.st/git/nubolfogef/Bagshui) |
 | [Aegis_RallyPower](https://github.com/daev-code/Aegis_RallyPower-Forever) | Blessing, buff and assignment manager for raids | Working blessing keys, no false "missing" in combat, 1.12-only options removed | [gtmahmoud/Aegis_RallyPower-OctoForever](https://github.com/gtmahmoud/Aegis_RallyPower-OctoForever) |
 | [Atlas-CFM](https://github.com/daev-code/Atlas-CFM) | Maps, loot tables and quests | No freeze after login, custom dungeons and items shown | [praxis/Atlas-CFM](https://octowow.st/git/praxis/Atlas-CFM) |
 | [auxForever](https://github.com/daev-code/auxForever) | Auction house: search, post in stacks, sniper | Posting in stacks, prices per item and stack, totals, vendor mode in the sniper | [Microchip/auxForever](https://octowow.st/git/Microchip/auxForever) |
