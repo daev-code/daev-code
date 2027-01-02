@@ -26,7 +26,7 @@ Blizzard's servers.
 |---|---|---|
 | [PaladinButton](https://github.com/daev-code/PaladinButton) | One attack key for paladin tanks, where Judgement uses up the seal | - |
 | [PallyPowerNextForever](https://github.com/daev-code/PallyPowerNextForever) | A button that casts whichever blessing is missing next | [Aegis_RallyPower-Forever](https://github.com/daev-code/Aegis_RallyPower-Forever) |
-| [BagshuiEmptyBagForever](https://github.com/daev-code/BagshuiEmptyBagForever) | Empties a bag into your other bags, or compacts them | Forever ports of [Bagshui](https://github.com/absir/Bagshui) |
+| [BagshuiEmptyBagForever](https://github.com/daev-code/BagshuiEmptyBagForever) | Empties a bag into your other bags, or compacts them | [Bagshui (Forever port)](https://octowow.st/git/nubolfogef/Bagshui) |
 | [pfUIBarOpacityForever](https://github.com/daev-code/pfUIBarOpacityForever) | Fades the action bars out of combat, per bar | - |
 
 ### Forks of other people's addons for the WoW Forever client
