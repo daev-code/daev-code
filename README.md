@@ -38,13 +38,13 @@ addon, which commit it started from and what's different.
 | Addon | What it does | Forked from |
 |---|---|---|
 | [Aegis_RallyPower](https://github.com/daev-code/Aegis_RallyPower-Forever) | Blessing, buff and assignment manager for raids | [gtmahmoud/Aegis_RallyPower-OctoForever](https://github.com/gtmahmoud/Aegis_RallyPower-OctoForever) |
-| [Atlas-CFM](https://github.com/daev-code/Atlas-CFM) | Maps, loot tables and quests | Copy of praxis's version of [byCFM2/Atlas-CFM](https://github.com/byCFM2/Atlas-CFM) |
-| [auxForever](https://github.com/daev-code/auxForever) | Auction house: search, post in stacks, sniper | Copy of Microchip's version |
-| [Cursive](https://github.com/daev-code/Cursive) | Your debuffs on several enemies at once | Copy of Microchip's version |
-| [Decursive](https://github.com/daev-code/Decursive-Forever) | Shows who needs dispelling | Copy of praxis's version of [2072/Decursive](https://github.com/2072/Decursive) |
+| [Atlas-CFM](https://github.com/daev-code/Atlas-CFM) | Maps, loot tables and quests | Copy of [praxis's version](https://octowow.st/git/praxis/Atlas-CFM) of [byCFM2/Atlas-CFM](https://github.com/byCFM2/Atlas-CFM) |
+| [auxForever](https://github.com/daev-code/auxForever) | Auction house: search, post in stacks, sniper | Copy of [Microchip's version](https://octowow.st/git/Microchip/auxForever) |
+| [Cursive](https://github.com/daev-code/Cursive) | Your debuffs on several enemies at once | Copy of [Microchip's version](https://octowow.st/git/Microchip/Cursive) |
+| [Decursive](https://github.com/daev-code/Decursive-Forever) | Shows who needs dispelling | Copy of [praxis's version](https://octowow.st/git/praxis/Decursive) of [2072/Decursive](https://github.com/2072/Decursive) |
 | [InstanceTimers](https://github.com/daev-code/InstanceTimers) | Keeps track of the five instances per hour | [MarcelineVQ/InstanceTimers](https://github.com/MarcelineVQ/InstanceTimers) |
 | [ItemRack](https://github.com/daev-code/ItemRack-Forever) | Equipment sets and events | [EfkaBz/ItemRack-Forever](https://github.com/EfkaBz/ItemRack-Forever) |
-| [LazyPig](https://github.com/daev-code/LazyPig-Forever) | Automatic loot rolls, quests, vendors and invitations | hgrem4ke's version of [obs1deus/obsideus_lazypig](https://github.com/obs1deus/obsideus_lazypig) |
+| [LazyPig](https://github.com/daev-code/LazyPig-Forever) | Automatic loot rolls, quests, vendors and invitations | [hgrem4ke's version](https://github.com/hgrem4ke/octowow-addon-LazyPig-forever) of [obs1deus/obsideus_lazypig](https://github.com/obs1deus/obsideus_lazypig) |
 | [OctoMail](https://github.com/daev-code/OctoMail) | Takes auction mail, keeps a mail log | [gralle1981/OctoMail](https://github.com/gralle1981/OctoMail) |
 | [oRA2](https://github.com/daev-code/oRA2) | Raid tools that also talk to the 1.12 version | [xorann/oRA2](https://github.com/xorann/oRA2) |
 | [shootyepgp](https://github.com/daev-code/shootyepgp) | Shows a guild's EPGP points, read-only | [gralle1981/shootyepgp](https://github.com/gralle1981/shootyepgp) |
